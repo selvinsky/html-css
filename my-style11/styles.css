@@ -8,6 +8,10 @@ h2 {
     font-size: 26px;
 }
 
+.section-title {
+    color: #0b57d0;
+}
+
 .lead {
     color: purple;
     font-size: 18px;
