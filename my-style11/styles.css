@@ -9,8 +9,8 @@ h2 {
 }
 
 .lead {
-    color: blue;
-    font-size: 16px;
+    color: purple;
+    font-size: 18px;
 }
 
 body {
@@ -29,15 +29,16 @@ a {
 
 .button.primary {
     background-color: #111;
-    color: #ffffff;
+    color: blueviolet;
 }
 
 section {
-    color: #0b57d0;
+    color: blueviolet;
     border: 2px solid #111111;
     padding: 12px;
 }
 
 p {
-    color: #0b57d0;
+    color: blueviolet;
+    font-size: 16px;
 }
