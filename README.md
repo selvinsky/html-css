@@ -1,14 +1,14 @@
-# ✦ HTML & CSS — My Learning Journey
+# ✦ HTML & CSS — Мой путь во Frontend
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Frontend%20Journey&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Мой%20путь%20во%20Frontend&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
 
-  ### Hey, I'm Danya! 👋
+  ### Привет! Меня зовут Даниил 👋
 
-  **Aspiring Frontend Developer**
+  **Будущий Frontend-разработчик**
 
-  Learning to turn ideas into beautiful and functional web experiences.
+  Изучаю веб-разработку, экспериментирую с кодом и создаю свои первые проекты.
 
   <br>
 
@@ -20,72 +20,74 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Обо мне
 
 Привет! Я Даниил, и это мой небольшой уголок на GitHub.
 
 Я изучаю Frontend-разработку и использую этот репозиторий, чтобы сохранять свои работы, эксперименты и прогресс в обучении.
 
-Мне нравится возможность создавать красивые и удобные интерфейсы, которые видят и используют реальные люди.
+Мне нравится создавать красивые и удобные веб-страницы, разбираться в устройстве сайтов и постепенно осваивать новые технологии.
 
-> Every expert was once a beginner.
+> Каждый профессионал когда-то был новичком.
 
-## 🎯 What I'm Learning
+## 🎯 Что я изучаю
 
-| Technology | Focus |
+| Технология | Что изучаю |
 |:---|:---|
-| 🌐 HTML5 | Page structure, semantic elements, forms and links |
-| 🎨 CSS3 | Styling, layouts, colors and responsive design |
-| ⚡ Emmet | Faster and more efficient coding |
-| 🛠️ Git & GitHub | Version control and project management |
+| 🌐 HTML5 | Структура страниц, теги, формы и ссылки |
+| 🎨 CSS3 | Стилизация, цвета, оформление и адаптивность |
+| ⚡ Emmet | Быстрое написание HTML-кода |
+| 🛠️ Git и GitHub | Работа с репозиториями и управление версиями |
 
-## 📂 Repository Structure
+## 📂 Структура репозитория
 
 ```text
 html-css/
 │
-├── index.html       # Introduction page
-├── Work.html        # Workspace
-├── Work_Five.html   # Website review: Wikipedia
-├── Work_Six.html    # Personal interests page
-├── Work_Seven.html  # Learning Emmet
+├── index.html       # Страница-знакомство
+├── Work.html        # Рабочая область
+├── Work_Five.html   # Обзор Википедии
+├── Work_Six.html    # Страница о моих интересах
+├── Work_Seven.html  # Практика Emmet
 │
-└── README.md        # You are here :)
+└── README.md        # Описание проекта
 ```
 
-## 📚 My Projects & Practice
+## 📚 Мои работы
 
-Here are some of the exercises I've completed along the way.
+Здесь собраны учебные задания и небольшие проекты, над которыми я работал в процессе изучения HTML.
 
-| Project | Description |
+| Файл | Описание |
 |:---|:---|
-| [index.html](./index.html) | A little introduction about me |
-| [Work_Five.html](./Work_Five.html) | Reviewing my favourite web resource |
-| [Work_Six.html](./Work_Six.html) | Personal page and interests |
-| [Work_Seven.html](./Work_Seven.html) | Exploring Emmet and HTML elements |
+| [index.html](./index.html) | Небольшая страница обо мне |
+| [Work_Five.html](./Work_Five.html) | Знакомство с Википедией |
+| [Work_Six.html](./Work_Six.html) | Мои интересы и увлечения |
+| [Work_Seven.html](./Work_Seven.html) | Изучение Emmet, списков и ссылок |
 
-## 🚀 My Goals
+## 🚀 Мои цели
 
-- [x] Create my first HTML pages
-- [x] Learn basic HTML structure
-- [x] Practice working with links and lists
-- [x] Explore Emmet
-- [ ] Master CSS fundamentals
-- [ ] Learn Flexbox and Grid
-- [ ] Build responsive websites
-- [ ] Create my first complete frontend project
+- [x] Создать первые HTML-страницы
+- [x] Изучить базовую структуру HTML
+- [x] Научиться работать со ссылками и списками
+- [x] Познакомиться с Emmet
+- [ ] Освоить основы CSS
+- [ ] Изучить Flexbox и Grid
+- [ ] Научиться создавать адаптивные сайты
+- [ ] Разработать полноценный Frontend-проект
 
-## 📈 The Journey Continues
+## 📈 Мой путь продолжается
 
-I'm not trying to learn everything overnight.
+Я не пытаюсь освоить всё за один день.
 
-This repository is a reminder that every small project, every mistake and every line of code brings me one step closer to becoming a better developer.
+Каждая новая страница, каждая ошибка и каждая написанная строчка кода — это ещё один шаг вперёд.
+
+Этот репозиторий будет постепенно расти вместе с моими знаниями и навыками.
 
 <div align="center">
 
-  ### Thanks for stopping by! ✨
+  ### Спасибо, что заглянул! ✨
 
-  *Still learning. Still building. Still improving.*
+  *Учусь. Практикуюсь. Развиваюсь.*
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
 
