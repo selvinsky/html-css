@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студия Метод</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h2>Студия Метод</h2>
+
+        <nav>
+            <ul>
+                <li><a href="#about">О студии</a></li>
+                <li><a href="#functional">Функционал</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h1>О Методе</h1>
+            <p class="lead">
+                Метод - веб-каталог сборников опытов для воспитателей и родителей детей дошкольного образования.
+            </p>
+            <p><a class="button primary" href="#application">Оставить заявку</a></p>
+        </section>
+
+        <section id="functional">
+            <h2>Функционал</h2>
+            <ul>
+                <li>Каталог опытов.</li>
+                <li>Добавление материалов.</li>
+                <li>Информация для родителей.</li>
+            </ul>
+        </section>
+
+        <section id="application">
+            <h2 class="section-title">Заявка</h2>
+            <p>Оставьте свои контакты, чтобы мы могли связаться с вами.</p>
+            <form>
+                <p>
+                    <label for="user-name">Имя</label>
+                    <input id="user-name" name="name" type="text">
+                </p>
+                <p>
+                    <label for="user-email">Электронная почта</label>
+                    <input id="user-email" name="email" type="email">
+                </p>
+                <p>
+                    <label for="user-message">Сообщение</label>
+                    <textarea id="user-message" name="message"></textarea>
+                </p>
+                <button type="button">Отправить заявку</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p>Почта: <a href="mailto:info@metod.ru">info@metod.ru</a></p>
+    </footer>
+</body>
+</html>
