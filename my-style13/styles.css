@@ -1,0 +1,59 @@
+html {
+    font-size: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #f6f4ef;
+}
+
+h1 {
+    color: #1f3a5f;
+    font-size: 2rem;
+    line-height: 1.25;
+    font-weight: 700;
+    font-family: Georgia, serif;
+}
+
+h2 {
+    color: #315b7d;
+    font-size: 1.5rem;
+    line-height: 1.25;
+    font-weight: 700;
+    font-family: Georgia, serif;
+}
+
+p {
+    color: #333333;
+    font-size: 1rem;
+}
+
+.lead {
+    color: #0b57d0;
+    font-size: 1.125rem;
+}
+
+.section-title {
+    color: #a04424;
+}
+
+a {
+    color: #075a9e;
+    text-decoration: underline;
+}
+
+header nav a {
+    color: #315b7d;
+    text-decoration: underline;
+}
+
+.button.primary {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: #315b7d;
+    color: #ffffff;
+    text-decoration: underline;
+}
