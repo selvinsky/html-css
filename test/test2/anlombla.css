@@ -1,0 +1,48 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #00901d;
+    color: rgb(255, 0, 0);
+    padding: 20px;
+}
+
+.content {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+
+.left {
+    width: 50%;
+    border: 2px solid black;
+    padding: 20px;
+}
+
+.left img {
+    width: 100%;
+    height: auto;
+}
+
+.right {
+    width: 50%;
+}
+
+.card {
+    border: 2px solid black;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.left img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+}
